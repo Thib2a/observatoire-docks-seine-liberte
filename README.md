@@ -3,7 +3,15 @@
 Un observatoire citoyen et indépendant pour comprendre et suivre les transformations
 des Docks de Saint-Ouen, de Seine-Liberté à Clichy et de leurs abords immédiats.
 
-**[Consulter le site](https://observatoire-docks-seine.org/) — V1.3.2**
+**[Consulter le site](https://observatoire-docks-seine.org/) — V1.3.3**
+
+## Revue documentaire du 17 décembre 2026
+
+Quatre photos de chantier illustrent la construction de l’hôpital en novembre et décembre. Trois perspectives complètent les galeries de Duo des Docks et de Rive Liberté.
+
+Les calendriers de l’avenue de la Liberté, de la rue Pierre et du groupe scolaire ont été précisés, ainsi que la livraison prévisionnelle de Chapitre 5 (R9A). Le chantier de l’hôpital et les logements des Bateliers font aussi l’objet de deux actualités. Sur les 43 fiches revues, 24 comportent des changements de contenu et 19 ont reçu uniquement des sources ou documents complémentaires.
+
+Le 14 décembre 2026, le conseil de la Métropole du Grand Paris a approuvé le compte rendu annuel à la collectivité locale (CRACL) de 2025 pour la ZAC des Docks. Il a également approuvé l’avenant qui prolonge la convention d’intervention foncière avec l’EPFIF, Saint-Ouen-sur-Seine et Plaine Commune. [Liste officielle des délibérations, page 3](https://www.metropolegrandparis.fr/sites/default/files/media/document/CM%202026%2012%2014%20-%20Liste%20d%C3%A9lib%C3%A9rations.pdf).
 
 ## Explorer les transformations
 
